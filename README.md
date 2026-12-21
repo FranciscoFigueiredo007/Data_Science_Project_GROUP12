@@ -14,7 +14,7 @@ notebooks/
 ├── 04_mapas.ipynb          
 ├── 05_ds_in_action.ipynb   
 data/
-├── raw/        o dataset original, nunca alterado
-└── processed/  o que cada frente entrega às outras
-outputs/        figuras e ficheiros gerados
+├── raw/        
+└── processed/  
+outputs/        
 ```
